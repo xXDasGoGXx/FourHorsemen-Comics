@@ -4,7 +4,7 @@ Owner works from an iPad (see HomeCommander-Claude `CLAUDE.md`). This repo is th
 **https://fourhorsemencomics.net** (owner's comic buying/selling business: "we buy, we sell, everyone wins").
 
 ## Status and open items (start here in a new chat; keep this section current)
-Last updated 2026-11-19. New chats start with no repos attached: attach FourHorsemen-Comics (and HomeCommander-Claude
+Last updated 2026-12-06. New chats start with no repos attached: attach FourHorsemen-Comics (and HomeCommander-Claude
 for anything on the servers), read both CLAUDE.md files, then this list.
 
 **Live and done**
@@ -15,11 +15,14 @@ for anything on the servers), read both CLAUDE.md files, then this list.
   Non-US visitors are still blocked on purpose.
 - Car magnets: 24x12 design in `marketing/`; the owner ordered 2 from VistaPrint (2026-11-15, font-free PDF).
 - Hidden preview page `/originalart` (see Log 2026-11-18), sent to the owner's artist friend.
+- Google review link `https://g.page/r/CTb4yj4dONqLEBM/review` (2026-12-06): "Review me on Google" button in About,
+  "Leave a review" in the footer, short link `fourhorsemencomics.net/review` (`site/review.html` redirect),
+  printable cards + QR in `marketing/`.
 
 **Waiting on the owner (nothing for Claude to do until he says)**
 - Search Console: owner to tap *Request indexing* (home page) and *Validate fix* on the 403 report if not done yet;
   Google emails admin@ when validation passes.
-- Business Profile: add a recovery email (his Yahoo), upload `marketing/google-profile-logo-1080.png` (logo) and
+- Business Profile: add a recovery email (his Yahoo; Google was still asking on 2026-12-06), upload `marketing/google-profile-logo-1080.png` (logo) and
   `google-profile-cover-1920x1080.png` (cover), later real phone photos (comics, the car with the magnet).
 - Original art consignment: waiting for the friend's answer. If yes: get his photos + size, medium, year, price per
   piece and the agreed cut, then replace the preview with the real page (real PayPal buttons, still "ships from the
@@ -93,6 +96,7 @@ for anything on the servers), read both CLAUDE.md files, then this list.
   `?v=N` on their links in every HTML page (now `?v=7`).
 
 ## Log (newest first)
+- 2026-12-06: Google reviews: owner got the review link from his profile ("Ask for reviews"): https://g.page/r/CTb4yj4dONqLEBM/review. Added a "Review me on Google" button in the About section, a "Leave a review" footer link, and `site/review.html` (meta-refresh, noindex, not in sitemap) so `/review` is a short link to say and print. `marketing/review-cards-letter-sheet.pdf` (10 business cards, 2x5 on Letter, QR + /review) and `marketing/google-review-qr.png` (QR checked by decoding). No CSS/JS change, so no ?v bump.
 - 2026-11-19: Google Business Profile VERIFIED (blue check, public knowledge panel with phone, hours, website; seen by the owner 13:20). Next: upload `marketing/google-profile-*.png` as logo/cover, real photos later. Note: fourhorsemencomics.com (and shop.fourhorsemencomics.com) belongs to an unrelated store, Four Horsemen Comics and Gaming, Morgantown WV; it ranks for the name, so always print and say ".net".
 - 2026-11-19: Google could not index the site (Search Console: 4 home-page URLs "Blocked due to access forbidden (403)" since Nov 6). Cause: Cloudflare custom rule `Block` = `(ip.src.country ne "US") or (cf.client.bot)`; Security Events showed Google-InspectionTool from AS15169 blocked by it. Owner changed it to `(ip.src.country ne "US") or (cf.client.bot and not http.host in {"fourhorsemencomics.net" "www.fourhorsemencomics.net"})`; live test 09:59 "URL is available to Google". Rule recorded in docs/RESTORE.md. Side effect to remember: the site is invisible outside the US (non-US block stays by the owner's earlier choice).
 - 2026-11-18: Hidden preview page `site/originalart.html` (served at /originalart via nginx try_files `$uri.html`): Original Art consignment mock-up for a friend of the owner's who sells original comic art (art stays with the artist and ships direct; buyer pays Matthew's PayPal; Matthew pays the artist his share). Sample pieces are drawn placeholders, buttons only show a preview note, `noindex, nofollow`, not linked from any page, not in sitemap.xml or robots.txt. Replace with the real page (artist's own photos, real PayPal buttons) only when the owner says the artist is in.
