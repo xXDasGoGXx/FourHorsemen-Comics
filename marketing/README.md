@@ -21,3 +21,12 @@ off weekly and before car washes.
 > what the same books are actually selling for right now. Local deals are paid in cash when we meet; PayPal is
 > available for books that ship. Call or text (520) 272-3253, or visit fourhorsemencomics.net to send a list or
 > photos of what you have.
+
+## Google review cards (2026-12-06)
+
+- `review-cards-letter-sheet.pdf`: 10 business-card-size "Thanks for the deal!" cards on one Letter page (2 x 5,
+  standard 3.5 x 2 in layout, dashed cut lines). Hand one out with each deal.
+- `google-review-qr.png`: the QR code alone, for texting or showing on the phone. It opens
+  https://g.page/r/CTb4yj4dONqLEBM/review (checked by decoding it).
+- `review-cards-source.py`: makes both (ReportLab; needs `site/assets/logo-hero.webp` converted to `logo-hero.png`).
+- Short link to say out loud or print: fourhorsemencomics.net/review (redirects to the Google review form).
