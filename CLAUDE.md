@@ -4,7 +4,7 @@ Owner works from an iPad (see HomeCommander-Claude `CLAUDE.md`). This repo is th
 **https://fourhorsemencomics.net** (owner's comic buying/selling business: "we buy, we sell, everyone wins").
 
 ## Status and open items (start here in a new chat; keep this section current)
-Last updated 2026-12-06. New chats start with no repos attached: attach FourHorsemen-Comics (and HomeCommander-Claude
+Last updated 2026-12-07. New chats start with no repos attached: attach FourHorsemen-Comics (and HomeCommander-Claude
 for anything on the servers), read both CLAUDE.md files, then this list.
 
 **Live and done**
@@ -18,11 +18,11 @@ for anything on the servers), read both CLAUDE.md files, then this list.
 - Google review link `https://g.page/r/CTb4yj4dONqLEBM/review` (2026-12-06): "Review me on Google" button in About,
   "Leave a review" in the footer, short link `fourhorsemencomics.net/review` (`site/review.html` redirect),
   printable cards + QR in `marketing/`.
+- Search Console: home page and learn.html both indexed ("URL is on Google", learn.html confirmed 2026-12-07);
+  sitemap read Dec 4, Success. Open the console signed in as admin@ (his browser is also signed in to an older
+  personal Google account, which has no access and shows "verify").
 
 **Waiting on the owner (nothing for Claude to do until he says)**
-- Search Console (checked with the owner 2026-12-06): home page indexed; sitemap read Dec 4, Success; learn.html
-  was "unknown to Google", owner tapped Request indexing 2026-12-06. Re-check in a week. Open the console signed in
-  as admin@ (his browser is also signed in to an older personal Google account, which has no access and shows "verify").
 - Business Profile: add a recovery email (his Yahoo; Google was still asking on 2026-12-06), upload `marketing/google-profile-logo-1080.png` (logo) and
   `google-profile-cover-1920x1080.png` (cover), later real phone photos (comics, the car with the magnet).
 - Original art consignment: waiting for the friend's answer. If yes: get his photos + size, medium, year, price per
@@ -97,6 +97,7 @@ for anything on the servers), read both CLAUDE.md files, then this list.
   `?v=N` on their links in every HTML page (now `?v=7`).
 
 ## Log (newest first)
+- 2026-12-07: learn.html is indexed (URL Inspection: "URL is on Google", HTTPS OK), one day after the indexing request.
 - 2026-12-06: Search Console email "Alternate page with proper canonical tag" = www, /prices.html, /sold.html pointing to the real pages (intended, no action). Page indexing: 1 indexed, 4 not indexed (403 leftover, redirect, alternate canonical, discovered-not-indexed). learn.html requested for indexing. Verification CNAME still present (checked read-cf-dns-records).
 - 2026-12-06: Google reviews: owner got the review link from his profile ("Ask for reviews"): https://g.page/r/CTb4yj4dONqLEBM/review. Added a "Review me on Google" button in the About section, a "Leave a review" footer link, and `site/review.html` (meta-refresh, noindex, not in sitemap) so `/review` is a short link to say and print. `marketing/review-cards-letter-sheet.pdf` (10 business cards, 2x5 on Letter, QR + /review) and `marketing/google-review-qr.png` (QR checked by decoding). No CSS/JS change, so no ?v bump.
 - 2026-11-19: Google Business Profile VERIFIED (blue check, public knowledge panel with phone, hours, website; seen by the owner 13:20). Next: upload `marketing/google-profile-*.png` as logo/cover, real photos later. Note: fourhorsemencomics.com (and shop.fourhorsemencomics.com) belongs to an unrelated store, Four Horsemen Comics and Gaming, Morgantown WV; it ranks for the name, so always print and say ".net".
