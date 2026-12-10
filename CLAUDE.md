@@ -4,7 +4,7 @@ Owner works from an iPad (see HomeCommander-Claude `CLAUDE.md`). This repo is th
 **https://fourhorsemencomics.net** (owner's comic buying/selling business: "we buy, we sell, everyone wins").
 
 ## Status and open items (start here in a new chat; keep this section current)
-Last updated 2026-12-07. New chats start with no repos attached: attach FourHorsemen-Comics (and HomeCommander-Claude
+Last updated 2026-12-10. New chats start with no repos attached: attach FourHorsemen-Comics (and HomeCommander-Claude
 for anything on the servers), read both CLAUDE.md files, then this list.
 
 **Live and done**
@@ -18,6 +18,9 @@ for anything on the servers), read both CLAUDE.md files, then this list.
 - Google review link `https://g.page/r/CTb4yj4dONqLEBM/review` (2026-12-06): "Review me on Google" button in About,
   "Leave a review" in the footer, short link `fourhorsemencomics.net/review` (`site/review.html` redirect),
   printable cards + QR in `marketing/`.
+  Google hands out the same link with different endings (e.g. `...LEAE/review` on 2026-12-10); the part before the
+  ending names the business, so both work. Keep `...LEBM` (it is printed on the cards); no site change needed.
+- First Google review 2026-12-10 (owner reported it; first lead from the car magnet came 2026-12-05).
 - Search Console: home page and learn.html both indexed ("URL is on Google", learn.html confirmed 2026-12-07);
   sitemap read Dec 4, Success. Open the console signed in as admin@ (his browser is also signed in to an older
   personal Google account, which has no access and shows "verify").
@@ -35,7 +38,8 @@ for anything on the servers), read both CLAUDE.md files, then this list.
 
 **Things to remember**
 - fourhorsemencomics.**com** is an unrelated store (Four Horsemen Comics and Gaming, Morgantown WV). Always ".net".
-  Not fixable (they use it); local Google results put the owner first for Tucson searches.
+  Not fixable (they use it). As of the 2026-11-28 check from Tucson, neither the site nor the Business Profile was on
+  page 1 for "comic books Tucson" or even "four horsemen comics tucson": reviews and photos are the plan.
 - The admin@ mailbox password was set by the owner (2026-10-20, add-mail-domain.sh); Claude never had it. The Google
   account on admin@ has its own password (owner reset it 2026-11-19).
 - Car-ad statistics (30-70k impressions, 97 % recall) are wrap-industry survey numbers, not evidence for door
@@ -97,6 +101,7 @@ for anything on the servers), read both CLAUDE.md files, then this list.
   `?v=N` on their links in every HTML page (now `?v=7`).
 
 ## Log (newest first)
+- 2026-12-10: FIRST Google review on the Business Profile (owner). He re-sent the review link as `g.page/r/CTb4yj4dONqLEAE/review`: same business as the site's `...LEBM` link (both answer Google's sign-in redirect the same way), so nothing changed on the site. Fixed the wrong "local results put the owner first" note.
 - 2026-12-07: learn.html is indexed (URL Inspection: "URL is on Google", HTTPS OK), one day after the indexing request.
 - 2026-12-06: Search Console email "Alternate page with proper canonical tag" = www, /prices.html, /sold.html pointing to the real pages (intended, no action). Page indexing: 1 indexed, 4 not indexed (403 leftover, redirect, alternate canonical, discovered-not-indexed). learn.html requested for indexing. Verification CNAME still present (checked read-cf-dns-records).
 - 2026-12-06: Google reviews: owner got the review link from his profile ("Ask for reviews"): https://g.page/r/CTb4yj4dONqLEBM/review. Added a "Review me on Google" button in the About section, a "Leave a review" footer link, and `site/review.html` (meta-refresh, noindex, not in sitemap) so `/review` is a short link to say and print. `marketing/review-cards-letter-sheet.pdf` (10 business cards, 2x5 on Letter, QR + /review) and `marketing/google-review-qr.png` (QR checked by decoding). No CSS/JS change, so no ?v bump.
