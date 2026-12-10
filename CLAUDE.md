@@ -20,14 +20,17 @@ for anything on the servers), read both CLAUDE.md files, then this list.
   printable cards + QR in `marketing/`.
   Google hands out the same link with different endings (e.g. `...LEAE/review` on 2026-12-10); the part before the
   ending names the business, so both work. Keep `...LEBM` (it is printed on the cards); no site change needed.
+- Business Profile logo (`marketing/google-profile-logo-1080.png`) and cover (`google-profile-cover-1920x1080.png`)
+  uploaded by the owner 2026-12-10.
 - First Google review 2026-12-10 (owner reported it; first lead from the car magnet came 2026-12-05).
 - Search Console: home page and learn.html both indexed ("URL is on Google", learn.html confirmed 2026-12-07);
   sitemap read Dec 4, Success. Open the console signed in as admin@ (his browser is also signed in to an older
   personal Google account, which has no access and shows "verify").
 
 **Waiting on the owner (nothing for Claude to do until he says)**
-- Business Profile: add a recovery email (his Yahoo; Google was still asking on 2026-12-06), upload `marketing/google-profile-logo-1080.png` (logo) and
-  `google-profile-cover-1920x1080.png` (cover), later real phone photos (comics, the car with the magnet).
+- Business Profile: add a recovery email (his Yahoo; Google was still asking on 2026-12-06), later real phone photos
+  (comics, the car with the magnet, him with a collection). No storefront photo: it is a service-area business with no
+  shop, so Google's "exterior" prompt does not apply. Logo + cover uploaded 2026-12-10.
 - Original art consignment: waiting for the friend's answer. If yes: get his photos + size, medium, year, price per
   piece and the agreed cut, then replace the preview with the real page (real PayPal buttons, still "ships from the
   artist"). If no: delete `site/originalart.html`.
@@ -101,6 +104,7 @@ for anything on the servers), read both CLAUDE.md files, then this list.
   `?v=N` on their links in every HTML page (now `?v=7`).
 
 ## Log (newest first)
+- 2026-12-10: Owner uploaded the Business Profile logo and cover from `marketing/`. He has no storefront (service area, address hidden), so no exterior photo; real photos of comics/the car come later.
 - 2026-12-10: FIRST Google review on the Business Profile (owner). He re-sent the review link as `g.page/r/CTb4yj4dONqLEAE/review`: same business as the site's `...LEBM` link (both answer Google's sign-in redirect the same way), so nothing changed on the site. Fixed the wrong "local results put the owner first" note.
 - 2026-12-07: learn.html is indexed (URL Inspection: "URL is on Google", HTTPS OK), one day after the indexing request.
 - 2026-12-06: Search Console email "Alternate page with proper canonical tag" = www, /prices.html, /sold.html pointing to the real pages (intended, no action). Page indexing: 1 indexed, 4 not indexed (403 leftover, redirect, alternate canonical, discovered-not-indexed). learn.html requested for indexing. Verification CNAME still present (checked read-cf-dns-records).
