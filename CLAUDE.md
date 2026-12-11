@@ -23,6 +23,8 @@ for anything on the servers), read both CLAUDE.md files, then this list.
 - Business Profile logo (`marketing/google-profile-logo-1080.png`) and cover (`google-profile-cover-1920x1080.png`)
   uploaded by the owner 2026-12-10.
 - First Google review 2026-12-10 (owner reported it; first lead from the car magnet came 2026-12-05).
+- Customer requests page `/requests.html` (2026-12-10): one collector's want list (Golden Age crime/horror/aviation).
+  Update it when the owner reports a book found or a new list; change the "List updated" date each time.
 - Search Console: home page and learn.html both indexed ("URL is on Google", learn.html confirmed 2026-12-07);
   sitemap read Dec 4, Success. Open the console signed in as admin@ (his browser is also signed in to an older
   personal Google account, which has no access and shows "verify").
@@ -78,7 +80,12 @@ for anything on the servers), read both CLAUDE.md files, then this list.
 - Pages: `index.html` (hero "I buy comics. I sell comics.", Key of the Day, what I buy, how it works, want lists and
   selling tips, why there's no price list, about Matthew + FAQ, contact form), `learn.html` (plain-English value guide:
   keys, eras, grading scale, raw vs slabbed, variants and reprints, why prices move, how to check sold prices, storage),
-  `404.html`. `prices.html` redirects to `learn.html`, `sold.html` to the front page.
+  `404.html`, `requests.html` (customer requests: books customers asked him to find; linked under the "What I buy"
+  cards and in the footers, deliberately NOT in the top menu). `prices.html` redirects to `learn.html`, `sold.html` to
+  the front page.
+- Requests page rules (owner, 2026-12-10): it must never read as "all I buy". It opens with "I buy all comics"
+  (Spider-Man, X-Men, Avengers...) and a "Don't see your books here? Call anyway." box. Titles, issues and condition
+  wishes only: no requester names, emails or budgets, and no prices.
 - Voice: first person ("I"), Matthew speaking. Only promises the owner confirmed (cash in person around Tucson,
   PayPal for shipped books, straight answer even if he passes, want lists, offers based on current sales).
 - **No prices anywhere.** The owner removed the Heritage price guide on 2026-11-14 because old sale prices set false
@@ -101,9 +108,10 @@ for anything on the servers), read both CLAUDE.md files, then this list.
   `assets/logo-header.webp` (header/footer); `assets/og-image.jpg` for link previews; `assets/logo.svg` is the favicon.
 - Fonts: Inter from Google Fonts (`opsz` axis; headings use the display size). Colors are tokens in `style.css`.
 - Caching: `/assets/` is cached for an hour (browsers and Cloudflare). When style.css or app.js change, bump the
-  `?v=N` on their links in every HTML page (now `?v=7`).
+  `?v=N` on their links in every HTML page (now `?v=8`).
 
 ## Log (newest first)
+- 2026-12-10: Customer requests page `site/requests.html` + sitemap entry, from a collector's emailed want list (3 top books, 39 more titles). Framed so sellers with Marvel/DC keys aren't put off (owner's concern): "I buy all comics" first, "Call anyway" box, link sits under the What I buy cards and in footers, not in the top menu. CSS added; ?v=8.
 - 2026-12-10: Owner uploaded the Business Profile logo and cover from `marketing/`. He has no storefront (service area, address hidden), so no exterior photo; real photos of comics/the car come later.
 - 2026-12-10: FIRST Google review on the Business Profile (owner). He re-sent the review link as `g.page/r/CTb4yj4dONqLEAE/review`: same business as the site's `...LEBM` link (both answer Google's sign-in redirect the same way), so nothing changed on the site. Fixed the wrong "local results put the owner first" note.
 - 2026-12-07: learn.html is indexed (URL Inspection: "URL is on Google", HTTPS OK), one day after the indexing request.
